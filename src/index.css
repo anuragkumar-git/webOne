@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@import "tailwindcss";
+
+
+@theme {
+  --color-forest: #1B4332;
+  --color-terracotta: #CB997E;
+  --color-marigold: #F4A261;
+  --color-sand: #F6F3EE;
+  --color-charcoal: #2B2B2B;
+  
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Cormorant Garamond', serif;
+
+  /* Premium Ease-out */
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body {
+  background-color: var(--color-sand);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+/* Base focus outline for accessibility */
+*:focus-visible {
+  outline: 2px solid var(--color-marigold);
+  outline-offset: 2px;
+}
